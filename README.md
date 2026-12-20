@@ -71,8 +71,6 @@ Open the local URL printed by Vite (by default, `http://localhost:5173`). The se
 
 ## 7. Screenshots & demo
 
-Add screenshots at the following paths to display them here:
-
 ![Lead tracker dashboard](docs/dashboard.png)
 
 ![MongoDB Compass database view](docs/compass.png)
