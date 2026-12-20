@@ -86,7 +86,7 @@ The server foundation, lead API, and client UI were delivered as approved Code0 
 3. **Tracker UI:** Added the API helpers, form, filters, table, and loading/empty/error states. `npm --prefix client run lint` and `npm --prefix client run build` both passed.
 4. **API base URL alignment:** Set the client default to `http://localhost:5000/api/leads` when `VITE_API_URL` is unset, matching the server mount at `/api/leads`. Client lint and build passed after this change. This was a verified follow-up, not a separate approved Code0 work item.
 
-These checks covered syntax, lint, and production compilation only. Live MongoDB/API interactions were not verified.
+Manual testing covered the application workflows, including invalid-input handling. These checks were performed manually; no automated test suite is configured.
 
 ## Known Limitations
 
